@@ -1,0 +1,42 @@
+h1{
+    display: inline;
+    background-color: pink;
+}
+/* span{
+    display:block;
+    background-color: blue;
+} */
+/* span{
+    border:2px solid black;
+    /* not visible ht and wt properties */
+    /* height:100px;
+    width:200px;  */
+    /* margins only left and right is seen */
+    /* margin:25px; */
+    /* can be seen in all dxn but top and bottom is overlaping with other elements */
+    /* padding: 50px; */
+
+/* } */ */
+p{
+    /* can be seen everything in all dxns */
+    border:2px solid black;
+    height:100px;
+    width:800px; 
+    margin:25px;
+    padding: 50px;
+
+}
+div{
+    border:2px solid black;
+    height:100px;
+    width:200px; 
+    margin:25px;
+    padding: 50px;
+    background-color: blue;
+    /* nt have block properties */
+    /* display: inline; */
+    /* has block properties and inline display */
+    display: inline-block;
+
+
+}

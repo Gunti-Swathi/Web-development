@@ -1,0 +1,18 @@
+#alph{
+    height:500px;
+    width:500px;
+    /* here if we keep opacity as 0 the text remains sme but background color disaperas */
+    /* background-color:rgba(255,255,0,1); */
+    background-color: #ff00ff00;
+
+
+
+}
+#opaci{
+    height:500px;
+    width:500px;
+    /*  here we  keep opacity as 0 the whole element disappears along with headings color everything as the opacity changes everything changes respectively*/
+    background-color: blue;
+   
+    opacity:1;
+}

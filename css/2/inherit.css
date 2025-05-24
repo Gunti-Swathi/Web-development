@@ -1,0 +1,19 @@
+form{
+    background-color: red;
+}
+/* inherit<individualy defined style */
+div{
+    background-color: yellow;
+}
+/* input boxes and button doesnt inherit prop from parent to make it inherit use the bellow code for the specific property */
+input{
+    background-color: inherit;
+}
+button{
+    background-color: inherit;
+
+
+}
+button:hover{
+    background-color: green;
+}

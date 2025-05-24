@@ -1,0 +1,22 @@
+/* 1st question */
+#cls{
+    height:150px;
+    width: 300px;
+    background-color:grey;
+    border:5px dotted black;
+    margin:20px 1em 40px 2em;
+    padding: 1em;
+}
+ /* 2nd question */
+ .divi{
+    height:100px;
+    width:100px;
+    background-color: pink;
+    border:2px solid black;
+    border-radius: 50%;
+    display: inline-block;
+ }
+ /* List items (<li>) have a default display property set to "list-item", which automatically adds bullet points in a list. However, when you change this property to "inline" using CSS, the bullets are removed as well. Essentially, you're overriding the browser's default styling with your own CSS rules. */
+ li{
+    display: inline;
+ }

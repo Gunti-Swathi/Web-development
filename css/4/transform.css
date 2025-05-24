@@ -1,0 +1,43 @@
+div{
+    background-color: red;
+    height:100px;
+    width:100px;
+    border:2px solid black;
+    margin:15px;
+}
+div:nth-last-of-type(2n){
+    background-color: blue;
+}
+div:nth-last-of-type(3n){
+    background-color: green;
+}
+#one{
+    /* transform:rotate(45deg); */
+    /* negtive makes it rotate in other dxn */
+    transform:rotate(-45deg);
+
+
+}
+#two{
+    /* transform: scale(1,2); */
+    /* transform:scaleX(2) */
+    transform:scaleY(2)
+}
+#three{
+    /* transform: translate(10px,10px); */
+    /* transform:translateX(10px); */
+    transform:translateY(-2px);
+}
+#four{
+    /* transform:skew(30deg); */
+    transform:skewY(30deg);
+/* can also use more than one prop */
+
+    /* transform:rotate(90deg) skew(45deg) */
+}
+#five{
+    /* box shadow not transform but other property */
+    border-width:0px;
+    box-shadow: 2px 2px 8px blue;
+    
+}

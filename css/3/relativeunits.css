@@ -1,0 +1,61 @@
+h1{
+    border:2px solid black;
+    /* outer there is nothing so parent is body */
+    width:33.33%;
+   
+}
+/* percentage */
+/* #outer{
+    height:400px;
+    width:100px;
+    background-color: blue;
+    margin:25px;
+    border: 2px solid black
+}
+#inner{
+    height:50%;
+    width:50px;
+    
+    background-color: green;
+    margin-top:50%;
+   
+
+} */
+/* em */
+#outer{
+    height: 500px;
+    width: 500px;
+    background-color: antiquewhite;
+    border: 2px solid blue;
+    font-size: 20px;
+}
+#inner{
+    height:1em;
+    width:1em;
+    background-color: green;
+    border: 2px solid black;
+    font-size: 2em;
+    padding:1em;
+    margin:1em;
+    line-height: 1em;
+    /* pading,ht,wt,margin uses element font size */
+    /* typographical prop like text related uses parents font size (as comparitive)*/
+    
+}
+button{
+    /* if padding is not w.r.t font then as we increase font the space will be more and less by using em we can make look better respect to font */
+    font-size: 50px;
+    border-radius: 15px;
+    border:5px solid black;
+    padding-left:1em;
+    padding-right:1em;
+
+}
+/* rem */
+html{
+    font-size: 25px;
+}
+div{
+    font-size:2rem;
+
+}

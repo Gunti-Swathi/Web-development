@@ -1,0 +1,63 @@
+div{
+    width:500;
+    height:500;
+    /* background-color: blue; */
+    /* animation-name: coloranim; */
+    /* animation-name: widthanimi;
+   
+    animation-duration: 2s;
+    animation-timing-function: ease-in;
+    animation-iteration-count: 3;
+    /* animation-iteration-count: infinity; */
+/* 
+    animation-direction: normal;
+    animation-delay: 0s; */ 
+    animation:coloranim 2s ease-in 0s 3 normal;
+
+    
+}
+@keyframes coloranim{
+    /* from{
+        background-color: blue;
+    }
+    to{
+        background-color: yellow;
+    } */
+    0%{
+        background-color: yellow;
+        
+    }
+    50%{
+        background-color: green;
+    }
+    80%{
+        background-color: pink;
+    }
+    100%{
+        background-color: red;;
+    }
+
+
+}
+@keyframes fontanimi{
+    from{
+        font-size: 40px;
+    }
+    to{
+       font-size: 100px;
+    }
+
+}
+/* can also apply 2 properties together */
+@keyframes widthanimi{
+    from{
+        width: 500px;
+        background-color: pink;
+    }
+    to{
+       width: 100px;
+       background-color: aqua;
+       border-radius: 15px;
+    }
+
+}

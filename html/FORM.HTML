@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Forms in html</title>
+    </head>
+    <body>
+        <form action="/action">
+            <!-- <input> -->
+            <br>
+            <!-- by default <input> is sme as type = text -->
+             <div>
+                <label for="usern">Enter a username </label>
+                <input type="text" id="usern" placeholder="username" name="uname">
+             </div>
+            
+            <div>
+                <input type="password"id="pwd" placeholder="password" name="pass">
+                <label for="pwd">Enter password</label>
+            </div>
+            <div>
+                <label for="age">Age:</label>
+                <input type="number" id="age"placeholder="Enter age">
+            </div>
+            <!-- CHECK BOX 1-->
+             <input type="checkbox" name="terms" id="termscond">
+             <label for="termscond">I agree to terms and conditions checked</label>
+             <!-- Radio button -->
+             <div>
+                <input type="radio" name="gender" id="M" value="male">
+                <label for="M">Male</label>
+            
+                <input type="radio" name="gender" id="F" value="female">
+                <label for="F">Female</label>
+
+             </div>
+             <!-- Group of check box -->
+             <div>
+                Chose intresting subjects:
+                <input type="checkbox" name="sub" id="math" value="math">
+                <label for="math">Maths</label>
+                <input type="checkbox" name="sub" id="phy" value="physics">
+                <label for="phy">Physics</label>
+                <input type="checkbox" name="sub" id="chem" value="chemistry">
+                <label for="chem">chemistry</label>
+
+
+             </div>
+             <!-- Dropdown using select element -->
+              <div>
+                <label for="profesion">Choose your profession: </label>
+                <select name="profession" id="profesion">
+                    <option>Select any value </option>
+
+                    <option value="Stu">Student </option>
+                    <option value="Dev"selected>Developer </option>
+
+
+                </select>
+                
+
+
+
+
+              </div>
+              <!-- Range input -->
+               <div>
+                <input type="range" min="0" max="100"step="10" name="volume" id="vol" value="40">
+                <label for="vol">Select any volume: </label>
+               </div>
+               <!-- Text area element -->
+                <div>
+                    <label for="feedback">Give your feedfack</label>
+                    <textarea id="feedback" placeholder="Write the feedback here" name="feedback"></textarea>
+                    <!-- can change size of text box using rows and cols attribute -->
+                    <!-- <textarea id="feedback" placeholder="Write the feedback here" name="feedback" rows="8" cols="70"></textarea> -->
+
+                </div>
+             
+            <!-- BUTTONS -->
+            <button type="submit">Submit form</button>
+            <button type="button"> hello</button>
+            <button type="reset"> clear</button>
+        </form>
+            <hr>
+            <hr>
+            <form action="https://www.youtube.com/results">
+                <input type="text" placeholder="search in youtube" name="search_query">
+                <button>Submit</button>
+            </form>
+            <hr>
+            <hr>
+            <form action="https://www.google.com/search">
+                <input type="text" placeholder="search in Google" name="q">
+                <button>Submit</button>
+            </form>
+
+            <!-- not advised to create button using inputs in html -->
+            <!-- can create using input -->
+             <!-- <input type="button"> -->
+             <!-- creates empty button without any label on it -->
+             <!-- <input type="button" value="hello 1">  -->
+             <!-- creates button type input with label -->
+              <!-- creates submit button without value which has default label submit on button -->
+             <!-- <input type="submit">  -->
+             <!-- we can change value of submit button using value -->
+             <!-- <input type="submit" value="click">  -->
+             <!-- reset button has default label rsest and  also can change value -->
+             <!-- <input type="reset">  -->
+
+
+
+
+
+            
+           <!-- The bellow are some oother commonly used types -->
+            <!-- <input type="email">
+            <br>
+            <input type="time">
+            <br>
+            <input type ="color"> -->
+
+       
+    
+    </body>
+</html>

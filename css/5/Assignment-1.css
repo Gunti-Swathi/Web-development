@@ -1,0 +1,15 @@
+#container{
+    height:50px;
+    width: 900px;
+    background-color: pink;
+    border:2px solid aquamarine;
+    display: flex;
+    flex-direction: row;
+}
+#container div{
+    height: 50px;
+    width:80px;
+    font-size: 24px;
+    text-align: center;
+    align-content: space-evenly;
+}

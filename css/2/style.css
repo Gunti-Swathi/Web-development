@@ -1,0 +1,105 @@
+/* universal selector */
+*{
+    font-family: "Arial";
+}
+/* element selector */
+h3{
+    color:red !important;
+}
+/* id selector */
+#login{
+    background-color: white;
+
+}
+
+#signup{
+    background-color: red;
+    color: white;
+}
+/* class selector */
+.upvote{
+    background-color: bisque;
+    color: rgb(0, 255, 0);
+    font-weight: 700;
+}
+/* descendant selector selects only  anchor tags inside paragraph */
+/* p a{
+    color: purple;
+    background-color: yellow;
+} */
+.post a{
+    color: blueviolet;
+    background-color: rgb(223, 214, 214);
+}
+/* Adjacent Sibling Combinator */
+p+h3{
+    color: chartreuse;
+}
+.upvote + button{
+    background-color: cornflowerblue;
+    color: darkblue;
+}
+/* child combinator */
+div>input{
+    background-color: darkgoldenrod;
+}
+/* Attribute Selector */
+input[type="text"]{
+    color:red;
+}
+input[type="password"]{
+    color:green;
+}
+input[type]{
+    background-color: yellowgreen;
+}
+
+/* Pseudo class */
+/* hover */
+button:hover{
+    background-color: black;
+    color:red;
+}
+h3:hover{
+    text-decoration: underline;
+}
+/* active */
+button:active{
+    color: pink;
+    background-color: darkmagenta;
+}
+p:active{
+    font-weight: 700;
+    background-color: green;
+}
+/* checked */
+input[type="radio"]:checked +label{
+    color:chocolate;
+    font-weight: 700;
+}
+input[type="checkbox"]:checked+label{
+    color:blue;
+    font-weight: bold;
+}
+/* nth-of-type */
+div:nth-of-type(2n){
+    background-color:blue;
+}
+
+/* Pseudo Elements */
+/* first letter */
+h1::first-letter{
+    color: blue;
+}
+/* first line */
+p::first-line{
+    color: pink;
+}
+/* selection */
+p::selection{
+    background-color: lightgreen;
+}
+/* inheritence */
+div{
+    background-color: red;
+}

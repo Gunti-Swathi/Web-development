@@ -1,0 +1,104 @@
+/* h1{
+    color:red;
+    background-color: green;
+}
+p{
+    color:aquamarine;
+    background-color: gray;
+}
+button{
+    color:chocolate;
+    background-color: cornsilk;
+} */
+
+
+ /* practice question */
+
+ /* h2{
+    color:orange;
+ }
+ button{
+    color:white;
+    background-color: blue;
+ }
+ p{
+    color: white;
+    background-color: black;
+ } */
+
+
+/* Color properties */
+
+/* named colors */
+/* h2{
+    color:red;
+} */
+
+/* rgb */
+/* p{
+    color:rgb(255,255,0);
+} */
+
+/* hexcode */
+/* h2{ */
+    /* color:#00ff00; */
+    /* both hexcode formats are same */
+    /* color:#0f0;
+
+    background-color: #000000;
+} */
+
+/* text align properties */
+/* h2{ */
+    /* centre alignment */
+    /* text-align: center; */
+    /* right alignment */
+/* By making width = 50 % even if we align left we get alignment on centre of doc as this alignmnt is w.r.t parent i.e width of h2 */
+    /* text-align: right; */
+    /* width:50%; */
+
+    /* left alignment */
+    /* text-align:left; */
+
+/* } */
+
+/* font weight */
+
+/* p{
+    text-align: justify;
+    font-weight:bold;
+    /* 700= bold */
+    /* 400=normal */
+    /* text-decoration: line-through;
+    text-decoration-color: blue;
+    text-decoration-style: dashed; */ 
+    
+/* }
+h1{
+    font-weight: 100;
+    text-decoration:wavy red underline;
+}
+h2{
+    text-decoration: overline;
+} */
+/* Removes underline for anchor tag */
+/* a{
+    text-decoration: none;
+} */
+
+/* line height(line spacing) and letter spacing*/
+/* p{ */
+    /* line-height: normal; */
+    /* line-height: 2; */
+    /* letter-spacing: normal; */
+    /* letter-spacing: 4px;
+
+} */
+
+/* font-size & font-family */
+
+ /* p{ 
+    font-size: 15px;
+    font-family: avant garde, calibri,arial; */
+    /* if avant grade is not supported by your browser try calibri if not calibri try arial... so lie this it creats a backup list */
+  /* } */

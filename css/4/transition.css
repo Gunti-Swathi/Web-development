@@ -1,0 +1,25 @@
+div{
+    height:100px;
+    width:100px;
+    background-color: red;
+    /* you can see change in transition with in 1sec */
+    /* transition:1s; */
+    /* first 1s is for duration of transition and 2 one is for delay after we hover to tranform */
+    /* transition: 1s 1s */
+    /* another shorthand all 4 in 1 */
+    /* transition:border-radius 1s ease 1s; */
+    margin-top:10px;
+    margin:0 auto;
+    transition:margin-top 1s ease-in 0.2s
+    /* transition:background-color 1s ease 1s; */
+
+
+}
+div:hover{
+    /* border-radius: 50%;
+    background-color: yellow; */
+    margin-top: 400px;
+    background-color: yellow;
+
+
+}
