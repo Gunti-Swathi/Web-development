@@ -1,0 +1,64 @@
+/* body {
+  font-family: Arial;
+}
+
+#mainImg {
+  width: 35%;
+}
+
+.box {
+  border: 0.25px solid black;
+  background-color: lightgray;
+  width: 200px;
+  padding: 1rem;
+}
+
+.boxLink {
+  text-decoration: none;
+}
+
+.oldImg {
+  height: 200px;
+  width: 200px;
+  margin-right: 1rem;
+}
+
+#description {
+  background-color: antiquewhite;
+}
+.green{
+  color:green;
+}
+.underline{
+  text-decoration: underline black wavy;
+} */
+
+/* .red{
+  color:red;
+}
+.blue{
+  color:blue;
+}
+.divi{
+  border-color: black;
+  background-color: pink;
+}
+.bstyle{
+  color:white;
+  background-color: blue;
+}
+.hstyle{
+  text-decoration: underline;
+  color:purple;
+} */
+
+/* body{
+  text-align:center;
+} */
+div{
+  height:100px;
+  width:200px;
+  border:1px solid black;
+  background-color: blue;
+  /* margin: auto; */
+}
